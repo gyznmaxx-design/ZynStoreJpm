@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>ZynStore JPM</title>
+
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #07080d;
+      color: white;
+      min-height: 100vh;
+    }
+
+    /* HEADER */
+    header {
+      text-align: center;
+      padding: 28px 15px 24px;
+      background: #0b0d13;
+      border-bottom: 1px solid #191c24;
+    }
+
+    header h1 {
+      color: #ffd000;
+      font-size: 26px;
+      margin-bottom: 8px;
+    }
+
+    header p {
+      color: #999ba3;
+      font-size: 15px;
+      line-height: 1.4;
+    }
+
+    /* CONTAINER */
+    .container {
+      width: 100%;
+      max-width: 700px;
+      margin: auto;
+      padding: 28px 15px;
+    }
+
+    .title {
+      color: #ffd000;
+      font-size: 21px;
+      font-weight: bold;
+      margin-bottom: 18px;
+    }
+
+    /* PRODUK */
+    .products {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 15px;
+    }
+
+    .product {
+      position: relative;
+      background: #101218;
+      border: 1px solid #1c1f27;
+      border-radius: 18px;
+      padding: 27px 12px 18px;
+      text-align: center;
+      min-height: 180px;
+      box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+    }
+
+    .discount {
+      position: absolute;
+      right: 9px;
+      top: -9px;
+      background: #ffd000;
+      color: #111;
+      padding: 6px 11px;
+      border-radius: 20px;
+      font-size: 12px;
+      font-weight: bold;
+    }
+
+    .product h2 {
+      font-size: 16px;
+      margin-bottom: 9px;
+    }
+
+    .price {
+      color: #ffd000;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+
+    .stock {
+      color: #00c99a;
+      font-size: 13px;
+      margin-bottom: 15px;
+    }
+
+    .order-btn {
+      border: none;
+      background: #ffd000;
+      color: #111;
+      font-weight: bold;
+      font-size: 14px;
+      padding: 12px 18px;
+      border-radius: 25px;
+      width: 100%;
+      cursor: pointer;
+      transition: 0.2s;
+    }
+
+    .order-btn:active {
+      transform: scale(0.96);
+    }
+
+    /* INFO */
+    .box {
+      background: #101218;
+      border: 1px solid #171a21;
+      border-radius: 18px;
+      padding: 22px 19px;
+      margin-top: 28px;
+    }
+
+    .box h2 {
+      color: #ffd000;
+      font-size: 19px;
+      margin-bottom: 15px;
+    }
+
+    .box p {
+      color: #aaaab0;
+      font-size: 15px;
+      line-height: 1.6;
+      margin: 7px 0;
+    }
+
+    .rules p {
+      color: #aaaab0;
+    }
+
+    /* FOOTER */
+    footer {
+      text-align: center;
+      color: #555861;
+      font-size: 12px;
+      padding: 30px 10px 45px;
+    }
+
+    /* HP KECIL */
+    @media (max-width: 360px) {
+      .products {
+        gap: 10px;
+      }
+
+      .product {
+        padding-left: 9px;
+        padding-right: 9px;
+      }
+
+      .price {
+        font-size: 18px;
+      }
+
+      .order-btn {
+        font-size: 13px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- HEADER -->
+  <header>
+    <h1>ZynStore JPM</h1>
+    <p>Panel Member JPM • Proses Cepat &<br>Otomatis</p>
+  </header>
+
+
+  <main class="container">
+
+    <!-- PRODUK -->
+    <h2 class="title">🔥 PILIH PAKET MEMBER</h2>
+
+    <div class="products">
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>5 Member</h2>
+        <div class="price">Rp2.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('5 Member', 'Rp2.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>10 Member</h2>
+        <div class="price">Rp4.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('10 Member', 'Rp4.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>15 Member</h2>
+        <div class="price">Rp6.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('15 Member', 'Rp6.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>20 Member</h2>
+        <div class="price">Rp8.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('20 Member', 'Rp8.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>25 Member</h2>
+        <div class="price">Rp10.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('25 Member', 'Rp10.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+
+      <div class="product">
+        <span class="discount">50%</span>
+        <h2>30 Member</h2>
+        <div class="price">Rp12.000</div>
+        <div class="stock">● Stok tersedia</div>
+        <button class="order-btn" onclick="order('30 Member', 'Rp12.000')">
+          Pilih Produk
+        </button>
+      </div>
+
+    </div>
+
+
+    <!-- KEUNTUNGAN -->
+    <div class="box">
+      <h2>KEUNTUNGAN JPM</h2>
+
+      <p>✔ Proses cepat</p>
+      <p>✔ Harga terjangkau</p>
+      <p>✔ Tanpa biaya tambahan</p>
+      <p>✔ Tanpa antre</p>
+    </div>
+
+
+    <!-- RULES -->
+    <div class="box rules">
+      <h2>RULES JPM</h2>
+
+      <p>⚠️ Pastikan data yang diberikan benar</p>
+      <p>⚠️ Jangan melakukan spam</p>
+      <p>⚠️ Ikuti ketentuan layanan</p>
+      <p>⚠️ Dilarang ikut push mem ketika proses berlangsung, larangan? proses dianggap selesai</p>
+    </div>
+
+  </main>
+
+
+  <!-- FOOTER -->
+  <footer>
+    © 2026 ZynStore JPM
+  </footer>
+
+
+  <script>
+    function order(produk, harga) {
+
+      alert(
+        "Produk: " + produk +
+        "\nHarga: " + harga +
+        "\n\nProduk berhasil dipilih!"
+      );
+
+      // Nanti bagian ini bisa diganti menjadi
+      // link WhatsApp / halaman pembayaran.
+    }
+  </script>
+
+</body>
+</html>
