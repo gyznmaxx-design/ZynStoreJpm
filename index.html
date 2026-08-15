@@ -290,19 +290,27 @@
   </footer>
 
 
-  <script>
-    function order(produk, harga) {
+<script>
+    const nomorWhatsApp = "6283139480447"; // GANTI dengan nomor WhatsApp kamu
 
-      alert(
-        "Produk: " + produk +
-        "\nHarga: " + harga +
-        "\n\nProduk berhasil dipilih!"
-      );
+      function order(produk, harga) {
 
-      // Nanti bagian ini bisa diganti menjadi
-      // link WhatsApp / halaman pembayaran.
-    }
-  </script>
+          const pesan =
+                "Halo Admin ZynStore JPM 👋\n\n" +
+                      "Saya ingin order:\n" +
+                            "Produk: " + produk + "\n" +
+                                  "Harga: " + harga + "\n\n" +
+                                        "Mohon diproses ya.";
+
+                                            const url =
+                                                  "https://wa.me/" +
+                                                        nomorWhatsApp +
+                                                              "?text=" +
+                                                                    encodeURIComponent(pesan);
+
+                                                                        window.location.href = url;
+                                                                          }
+                                                                          </script>
 
 </body>
 </html>
